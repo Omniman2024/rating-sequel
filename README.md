@@ -39,7 +39,12 @@ This dataset is available in Kaggle - https://www.kaggle.com/datasets/thedevasta
 ---
 
 ##  Key Observations
+![Rating Trend](output/rating_trend.png)
 
+*Fig-1 : Trend of Rating of movies over progressive sequels.*
+![Box_Plot](output/boxplot.png)
+
+*Fig-2 : Variation of rating.*
 - **Negative correlations** suggest that, on average, sequels tend to perform worse than their predecessors.
 - The trend lineplot clearly visualizes the average rating drop across sequel numbers for each group.
 
